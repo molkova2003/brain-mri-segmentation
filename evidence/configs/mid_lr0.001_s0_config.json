@@ -1,0 +1,17 @@
+{
+  "model": "mid",
+  "lr": 0.001,
+  "seed": 0,
+  "epochs": 40,
+  "patience": 10,
+  "batch_size": 16,
+  "weight_decay": 0.0,
+  "augment": false,
+  "select_metric": "slice_dice_mean",
+  "amp": true,
+  "data_root": "/kaggle/input/datasets/dariamolkova/brain-mri/dataset",
+  "cache_dir": "/kaggle/working/cache",
+  "out_dir": "/kaggle/working/results/runs/mid_lr0.001_s0",
+  "sched_patience": 4,
+  "sched_factor": 0.5
+}

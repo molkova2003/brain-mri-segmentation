@@ -1,0 +1,60 @@
+{
+  "time": "2026-11-29 23:38:06",
+  "select_metric": "slice_dice_mean",
+  "runs": {
+    "light_lr0.0003_s0": {
+      "model": "light",
+      "seed": 0,
+      "lr": 0.0003,
+      "threshold": 0.75
+    },
+    "light_lr0.0003_s1": {
+      "model": "light",
+      "seed": 1,
+      "lr": 0.0003,
+      "threshold": 0.55
+    },
+    "light_lr0.0003_s2": {
+      "model": "light",
+      "seed": 2,
+      "lr": 0.0003,
+      "threshold": 0.35
+    },
+    "standard_lr0.0003_s0": {
+      "model": "standard",
+      "seed": 0,
+      "lr": 0.0003,
+      "threshold": 0.3
+    },
+    "standard_lr0.0003_s1": {
+      "model": "standard",
+      "seed": 1,
+      "lr": 0.0003,
+      "threshold": 0.35
+    },
+    "standard_lr0.0003_s2": {
+      "model": "standard",
+      "seed": 2,
+      "lr": 0.0003,
+      "threshold": 0.3
+    },
+    "mid_lr0.0003_s0": {
+      "model": "mid",
+      "seed": 0,
+      "lr": 0.0003,
+      "threshold": 0.2
+    },
+    "mid_lr0.0003_s1": {
+      "model": "mid",
+      "seed": 1,
+      "lr": 0.0003,
+      "threshold": 0.3
+    },
+    "mid_lr0.0003_s2": {
+      "model": "mid",
+      "seed": 2,
+      "lr": 0.0003,
+      "threshold": 0.5
+    }
+  }
+}

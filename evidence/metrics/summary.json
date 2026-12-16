@@ -1,0 +1,70 @@
+{
+  "margin": 0.02,
+  "bootstrap": [
+    {
+      "a": "light",
+      "b": "standard",
+      "metric": "pos_dice",
+      "n_patients": 16,
+      "mean_diff": -0.020816582465579457,
+      "ci_low": -0.06507848426807641,
+      "ci_high": 0.01467539873772987,
+      "noninferior_vs_margin": false
+    },
+    {
+      "a": "light",
+      "b": "standard",
+      "metric": "pooled_dice",
+      "n_patients": 16,
+      "mean_diff": -0.020115074849831924,
+      "ci_low": -0.06486321179728136,
+      "ci_high": 0.015795498427473558,
+      "noninferior_vs_margin": ""
+    },
+    {
+      "a": "mid",
+      "b": "standard",
+      "metric": "pos_dice",
+      "n_patients": 16,
+      "mean_diff": 0.012465270625433632,
+      "ci_low": -0.009961984743119712,
+      "ci_high": 0.03728831034457982,
+      "noninferior_vs_margin": true
+    },
+    {
+      "a": "mid",
+      "b": "standard",
+      "metric": "pooled_dice",
+      "n_patients": 16,
+      "mean_diff": 0.01796914240207919,
+      "ci_low": 0.003118457296386614,
+      "ci_high": 0.035547461662521304,
+      "noninferior_vs_margin": ""
+    },
+    {
+      "a": "light",
+      "b": "mid",
+      "metric": "pos_dice",
+      "n_patients": 16,
+      "mean_diff": -0.033281853091013086,
+      "ci_low": -0.0845305566691497,
+      "ci_high": 0.00603852563810362,
+      "noninferior_vs_margin": false
+    },
+    {
+      "a": "light",
+      "b": "mid",
+      "metric": "pooled_dice",
+      "n_patients": 16,
+      "mean_diff": -0.038084217251911114,
+      "ci_low": -0.0832520234019395,
+      "ci_high": -0.0039496188926318706,
+      "noninferior_vs_margin": ""
+    }
+  ],
+  "n_seeds": {
+    "light": 3,
+    "mid": 3,
+    "standard": 3
+  }
+}

@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints
+evidence/checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Raw datasets and caches
+data/
+datasets/
+cache/
+
+# Credentials
+.env
+
+# Patient- and slice-level evidence pending review
+evidence/audit/per_patient.csv
+evidence/audit/slice_table.csv
+evidence/audit/low_coverage_slices.csv
+evidence/metrics/per_patient_*.csv
+evidence/metrics/worst_*.csv
+evidence/metrics/test_counts.csv
+evidence/metrics/val_counts.csv

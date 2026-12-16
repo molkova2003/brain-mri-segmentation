@@ -1,0 +1,119 @@
+{
+  "splits": [
+    {
+      "split": "train",
+      "patients": 77,
+      "slices": 2763,
+      "positive": 969,
+      "empty": 1794,
+      "frac_empty": 0.6492942453854506,
+      "area_min": 23,
+      "area_q25": 757.0,
+      "area_median": 1584.0,
+      "area_q75": 2863.0,
+      "area_max": 7683,
+      "frac_pos_pixels_overall": 0.010573413032921078,
+      "mask_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "split": "val",
+      "patients": 17,
+      "slices": 598,
+      "positive": 204,
+      "empty": 394,
+      "frac_empty": 0.6588628762541806,
+      "area_min": 7,
+      "area_q25": 539.0,
+      "area_median": 1148.5,
+      "area_q75": 2154.25,
+      "area_max": 6411,
+      "frac_pos_pixels_overall": 0.008089760872831312,
+      "mask_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "split": "test",
+      "patients": 16,
+      "slices": 568,
+      "positive": 200,
+      "empty": 368,
+      "frac_empty": 0.647887323943662,
+      "area_min": 67,
+      "area_q25": 816.75,
+      "area_median": 1908.0,
+      "area_q75": 2824.0,
+      "area_max": 7929,
+      "frac_pos_pixels_overall": 0.011288844363790162,
+      "mask_values": [
+        0,
+        1
+      ]
+    }
+  ],
+  "patient_disjoint": true,
+  "patients_with_no_positive_slice": 0,
+  "slices_per_patient": {
+    "count": 110.0,
+    "mean": 35.71818181818182,
+    "std": 15.193632066740424,
+    "min": 20.0,
+    "25%": 23.25,
+    "50%": 33.0,
+    "75%": 39.5,
+    "max": 88.0
+  },
+  "frac_pos_per_patient": {
+    "count": 110.0,
+    "mean": 0.3560785538843336,
+    "std": 0.1128214694689974,
+    "min": 0.13513513513513514,
+    "25%": 0.2727272727272727,
+    "50%": 0.3566646378575776,
+    "75%": 0.4427083333333333,
+    "max": 0.6666666666666666
+  },
+  "train_channel_mean": {
+    "pre-contrast": 0.08636758855240965,
+    "FLAIR": 0.08212493891200387,
+    "post-contrast": 0.08666511552177514
+  },
+  "train_channel_std": {
+    "pre-contrast": 0.12920154900830053,
+    "FLAIR": 0.12254115029465655,
+    "post-contrast": 0.12799671802846116
+  },
+  "train_mean_intensity_pos_vs_empty": {
+    "pre-contrast": {
+      "positive": 25.254406058013256,
+      "empty": 20.278740558603005
+    },
+    "FLAIR": {
+      "positive": 23.88340427016818,
+      "empty": 19.3530316900383
+    },
+    "post-contrast": {
+      "positive": 24.57027683317108,
+      "empty": 20.765110853656612
+    }
+  },
+  "coverage_quantiles": {
+    "0.0": 0.2005615234375,
+    "0.01": 0.441619873046875,
+    "0.05": 0.7469451904296875,
+    "0.25": 0.930389404296875,
+    "0.5": 0.9732208251953125,
+    "0.75": 0.99249267578125,
+    "1.0": 1.0
+  },
+  "low_coverage": {
+    "threshold": 0.75,
+    "n": 198,
+    "n_positive": 63,
+    "frac_of_all_empty_slices": 0.0528169014084507
+  }
+}
